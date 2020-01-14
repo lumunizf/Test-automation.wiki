@@ -1,1 +1,1 @@
-Copyright © 2019 by Luciana Muniz Freire. Todos os direitos reservados.
+Copyright © 2020 by Luciana Muniz Freire. Todos os direitos reservados.
